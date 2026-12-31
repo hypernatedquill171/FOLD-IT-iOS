@@ -1072,25 +1072,5 @@ ${gue}${d}`,tokens:{light:l,dark:s},defaultMode:o==="dark"?"dark":"light"}}funct
  new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
  scan();
 })();
-</script><script id="foldit-ios-scroll-preserve">
-(()=>{
- if('scrollRestoration' in history)history.scrollRestoration='manual';
- document.addEventListener('click',e=>{
-  const b=e.target.closest('button');
-  if(!b)return;
-  const t=(b.innerText||b.textContent||'').replace(/\s+/g,' ').trim();
-  if(!/^(previous|next|next step)$/i.test(t))return;
-  const r=document.querySelector('#root');
-  const rt=r?r.scrollTop:0;
-  const wt=window.scrollY||0;
-  const restore=()=>{
-   if(r&&r.isConnected)r.scrollTop=rt;
-   window.scrollTo(0,wt);
-  };
-  requestAnimationFrame(()=>requestAnimationFrame(restore));
-  setTimeout(restore,100);
- },true);
-})();
-</script>
 </body>
 </html>
